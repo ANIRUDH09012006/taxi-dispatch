@@ -178,3 +178,7 @@ Required CSV:
 
 Targets: exact allocation agreement 100% on all tested queries; runtime reduction vs full Dijkstra >=35% is a non-blocking empirical goal. Historical up to 99.03% (103.077×) is from prior synthetic prototype and only valid in that specific setup. Recompute on target laptop; distinguish "up to" from median across configurations. CV bullet after tests: "Reduced median taxi allocation/ETA query runtime by [X]% ([S]×) against full Dijkstra on a simulated [V]-node, [E]-road network using early-terminating reverse Dijkstra and node-indexed taxis." "Verified [N/N] exact assignments and arrival times against independent reference implementations." Include static snapshots and benchmark hardware. Document Dijkstra proof, adjacency list vs matrix, priority queue, why MST incorrect, tie handling, directed reversal, complexity, benchmarking fairness. Existing source archive can be used as learning artifact, not proof of a new run. No claims of actual traffic, rider latency, production scale or Uber/Ola integration.
 
+
+## Advanced synthetic milestone
+
+See [architecture, tests and benchmark](ADVANCED_ROUTING.md).

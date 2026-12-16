@@ -1,1 +1,58 @@
-{"mode":"synthetic_benchmark","nodes":2500,"directed_edges":4900,"queries":180,"fleet":250,"repeated_runtime_ms":5491.71,"reverse_graph_runtime_ms":89.2552,"speedup":61.5281,"mismatches":0,"correctness_pct":100.0,"ctest_passed":1,"ctest_total":1,"status":"VERIFIED"}
+{
+  "mode": "synthetic_benchmark",
+  "nodes": 2500,
+  "directed_edges": 4900,
+  "queries": 180,
+  "fleet": 250,
+  "repeated_runtime_ms": 5491.71,
+  "reverse_graph_runtime_ms": 89.2552,
+  "speedup": 61.5281,
+  "mismatches": 0,
+  "correctness_pct": 100.0,
+  "ctest_passed": 1,
+  "ctest_total": 1,
+  "status": "VERIFIED",
+  "advanced_synthetic": {
+    "peak_rss_kib": 8064,
+    "test_platform": "Linux GCC 14.2 -O3",
+    "assignment_matches": 360,
+    "point_checks": 1080,
+    "spatial_matches": 360,
+    "scenarios": [
+      {
+        "traffic": "1",
+        "nodes": "2500",
+        "edges": "9800",
+        "taxis": "250",
+        "requests": "180",
+        "assignment_matches": "180",
+        "point_checks": "540",
+        "spatial_matches": "180",
+        "naive_ms": "8213.79",
+        "full_cached_ms": "35.0735",
+        "early_ms": "3.18674",
+        "point_full_ms": "39.7173",
+        "point_early_ms": "20.5386",
+        "astar_ms": "8.38659",
+        "bidir_ms": "17.5601"
+      },
+      {
+        "traffic": "3",
+        "nodes": "2500",
+        "edges": "9800",
+        "taxis": "250",
+        "requests": "180",
+        "assignment_matches": "180",
+        "point_checks": "540",
+        "spatial_matches": "180",
+        "naive_ms": "8818.42",
+        "full_cached_ms": "32.3087",
+        "early_ms": "1.89907",
+        "point_full_ms": "33.1426",
+        "point_early_ms": "18.8394",
+        "astar_ms": "10.4906",
+        "bidir_ms": "13.7483"
+      }
+    ]
+  }
+}
