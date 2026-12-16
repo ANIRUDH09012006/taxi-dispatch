@@ -9,3 +9,5 @@ The benchmark is synthetic and does not represent production traffic. Runtime is
 ## Advanced synthetic milestone
 
 Verified C++17 routing APIs, exact dynamic-availability dispatch, and spatial queries on two simulated traffic snapshots; [reproduction and evidence](ADVANCED_ROUTING.md).
+
+OpenStreetMap demo: 139 nodes, 197 directed edges, 60/60 cross-algorithm route agreements. [Setup and limits](OSM_DEMO.md).

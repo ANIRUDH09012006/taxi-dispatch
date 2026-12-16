@@ -17,3 +17,5 @@
 - Verified 360 spatial-index queries against exhaustive scanning with 250 taxis and per-request availability updates.
 
 [Scope and reproduction](ADVANCED_ROUTING.md).
+
+OpenStreetMap demo: 139 nodes, 197 directed edges, 60/60 cross-algorithm route agreements. [Setup and limits](OSM_DEMO.md).

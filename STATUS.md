@@ -5,3 +5,5 @@ Project 03 core graph validation, Dijkstra, repeated-search and full-search assi
 ## Advanced routing
 
 Verified and benchmarked early reverse assignment, point early Dijkstra, admissible A*, bidirectional search and a spatial index. [Details](ADVANCED_ROUTING.md).
+
+OpenStreetMap demo: 139 nodes, 197 directed edges, 60/60 cross-algorithm route agreements. [Setup and limits](OSM_DEMO.md).

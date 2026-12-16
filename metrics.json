@@ -54,5 +54,14 @@
         "bidir_ms": "13.7483"
       }
     ]
+  },
+  "osm_demo": {
+    "nodes": 139,
+    "directed_edges": 197,
+    "queries": 60,
+    "reachable": 11,
+    "matching_algorithms": 60,
+    "attribution": "\u00a9 OpenStreetMap contributors, ODbL https://www.openstreetmap.org/copyright",
+    "assumed_speed_kmh": 30
   }
 }

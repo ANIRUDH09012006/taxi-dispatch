@@ -28,6 +28,16 @@ class Router {
    for(auto e:g_.adjacent(u)){auto v=add_cost(d[u],e.weight);if(v<d[e.to]){d[e.to]=v;q.emplace(add_cost(v,h(e.to)),e.to);}}
   }return INF;
  }
+ std::pair<Seconds,std::vector<NodeId>> path(NodeId s,NodeId t)const{
+  (void)p_.at(s);(void)p_.at(t);
+  std::vector<Seconds>d(g_.size(),INF);std::vector<NodeId> parent(g_.size(),-1);
+  Queue q;d[s]=0;q.emplace(0,s);
+  while(!q.empty()){auto [cost,u]=q.top();q.pop();if(cost!=d[u])continue;if(u==t){
+   std::vector<NodeId> result;for(NodeId v=t;v!=-1;v=parent[v])result.push_back(v);
+   std::reverse(result.begin(),result.end());return {cost,result};}
+   for(auto e:g_.adjacent(u)){auto v=add_cost(cost,e.weight);if(v<d[e.to]){d[e.to]=v;parent[e.to]=u;q.emplace(v,e.to);}}
+  }return {INF,{}};
+ }
  Seconds bidirectional(NodeId s,NodeId t)const{
   (void)p_.at(s);(void)p_.at(t);if(s==t)return 0;
   std::vector<Seconds>d[2]={std::vector<Seconds>(g_.size(),INF),std::vector<Seconds>(g_.size(),INF)};

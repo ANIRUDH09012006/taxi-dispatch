@@ -8,4 +8,4 @@ Dependencies: MSVC/CMake build is verified. Remaining work is algorithm benchmar
 
 ## Remaining after advanced milestone
 
-Add an attributed licensed real OSM fixture, path reconstruction, interactive visualization, external service API and representative repeated hardware/scale characterization. Current snapshots simulate traffic and availability; no live feeds.
+The attributed local OSM demo, path output and offline HTML generator are verified. Remaining: wider extracts with turn restrictions, browser usability, live feeds and hosted API, repeated hardware/scale characterization and field ETA validation.

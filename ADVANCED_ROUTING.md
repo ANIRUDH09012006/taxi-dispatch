@@ -1,6 +1,6 @@
 # Advanced directed taxi routing
 
-C++17 public interfaces in `include/advanced.hpp`: `Router::shortest` (optional A*), `Router::bidirectional`, `Router::assign_early`, and `TaxiIndex::box`. Build one immutable forward/reverse snapshot per road-weight update, provide current availability per assignment, and rebuild the separate box index when availability changes. The box is diagnostic, not a filter on exact assignment. Routes here return ETA, not a path polyline.
+C++17 public interfaces in `include/advanced.hpp`: `Router::shortest` (optional A*), `Router::bidirectional`, `Router::assign_early`, and `TaxiIndex::box`. Build one immutable forward/reverse snapshot per road-weight update, provide current availability per assignment, and rebuild the separate box index when availability changes. The box is diagnostic, not a filter on exact assignment. The additive local route CLI returns ETAs and node paths.
 
 A* uses Manhattan distance times the minimum integer edge-cost/distance ratio for this graph, a consistent lower bound (possibly zero). Bidirectional search runs in forward/reverse graphs and stops at the sum of the minimum frontier distances. Early assignment continues through tied ETAs and selects the smallest taxi ID. Disconnected directed graph checks include unreachable paths and unavailable taxis.
 
@@ -24,4 +24,4 @@ Single Linux GCC 14.2 Release run, 2,500 nodes, 9,800 directed edges, 250 taxi r
 - Congested totals: 8,818.42 / 32.3087 / 1.89907 ms respectively (17.01× versus cached full reverse).
 - Nominal point-run times: full 39.7173 ms, early 20.5386 ms, A* 8.38659 ms, bidirectional 17.5601 ms. Congested values in [CSV](advanced_benchmark.csv).
 
-This is a synthetic timing comparison, not field traffic, GPS or live operational accuracy. OSM import, visual routing and external service interfaces remain outstanding. Original Windows benchmark files and metrics remain recognizable alongside this separate 9,800-edge experiment.
+This is a synthetic timing comparison, not field traffic, GPS or live operational accuracy. The separate [OSM demo](OSM_DEMO.md) provides a local JSON-lines API and route visualization; hosted service and GPS validation remain outstanding. Original Windows benchmark files and metrics remain recognizable alongside this separate 9,800-edge experiment.

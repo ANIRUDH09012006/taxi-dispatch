@@ -182,3 +182,5 @@ Targets: exact allocation agreement 100% on all tested queries; runtime reductio
 ## Advanced synthetic milestone
 
 See [architecture, tests and benchmark](ADVANCED_ROUTING.md).
+
+OpenStreetMap demo: 139 nodes, 197 directed edges, 60/60 cross-algorithm route agreements. [Setup and limits](OSM_DEMO.md).
