@@ -1,1 +1,1 @@
-{"mode":"fixture","ctest_passed":1,"ctest_total":1,"benchmark_status":"NOT_RUN","status":"PARTIAL"}
+{"mode":"synthetic_benchmark","nodes":2500,"directed_edges":4900,"queries":180,"fleet":250,"repeated_runtime_ms":5491.71,"reverse_graph_runtime_ms":89.2552,"speedup":61.5281,"mismatches":0,"correctness_pct":100.0,"ctest_passed":1,"ctest_total":1,"status":"VERIFIED"}
