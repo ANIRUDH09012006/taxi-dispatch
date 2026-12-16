@@ -1,0 +1,6 @@
+metric,value,unit,mode
+ctest_passed,1,count,fixture
+ctest_total,1,count,fixture
+graph_nodes,,count,not_run
+allocation_queries,,count,not_run
+runtime_reduction_pct,,percent,not_run
