@@ -1,0 +1,1 @@
+# No Python dependencies. Build requirements: CMake 3.16+ and a C++17 compiler.
